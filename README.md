@@ -82,10 +82,6 @@
   <a href="https://wiki.archlinux.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="archlinux" width="40" height="40" style="padding-right:10px;" />
   </a>
-  <!-- Ubuntu -->
-  <a href="https://ubuntu.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" alt="ubuntu" width="40" height="40" style="padding-right:10px;" />
-  </a>
   <!-- PremierePro -->
   <a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg" alt="premierepro" width="40" height="40" style="padding-right:10px;" />
